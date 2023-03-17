@@ -9,7 +9,7 @@
 🕵🏻‍♀️ [Analyseren](https://github.com/EmonaSantiago/WLW-LetsJam/wiki/%F0%9F%95%B5%F0%9F%8F%BB%E2%80%8D%E2%99%80%EF%B8%8F-Analyseren)
 "Wat er moet gebeuren"
 
-🎨 [Onwterpen](https://github.com/EmonaSantiago/WLW-LetsJam/wiki/%F0%9F%8E%A8Ontwerpen)
+🎨 [Ontwerpen](https://github.com/EmonaSantiago/WLW-LetsJam/wiki/%F0%9F%8E%A8Ontwerpen)
 "ontwerpbeslissingen"
 
 🛠 [Bouwen]()
