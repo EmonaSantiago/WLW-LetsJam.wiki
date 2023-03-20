@@ -10,6 +10,8 @@
 
 🎨[Figma]()
 
+🏃🏻‍♀️💨 [Na het schetsen]()
+
 ## ✍️Schetsen papier
 
 Een snelle schets gemaakt op papier. De pages zijn onder elkaar te zien. Zo bovenin de homepage en zo naar beneden. Met de blauwe lijnen zijn de pages te zien. 
@@ -28,3 +30,7 @@ Ben gaan werken met donker blauwe lijnen om onderscheid te maken tussen de pages
 In figma werken met grids. 
 
 <img width="1000" alt="Schermafbeelding 2023-03-15 om 19 17 55" src="https://user-images.githubusercontent.com/90447045/225405477-5536877e-0741-4731-b16b-dfa9f8686900.png">
+
+### Planning
+
+Na het hebben van een ontwerp kan ik eindelijk beginnen met het [bouw fase]()! 
