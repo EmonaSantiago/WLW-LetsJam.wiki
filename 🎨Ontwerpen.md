@@ -1,16 +1,16 @@
 # 🎨Ontwerpen
 ### Navigatie door het Ontwerp fase!
 
-✍️[Schetsen]()
+✍️[Schetsen](https://github.com/EmonaSantiago/WLW-LetsJam/wiki/%F0%9F%8E%A8Ontwerpen#%EF%B8%8Fschetsen-papier)
 
-📐[Activity diagram]()
+📐[Activity diagram](https://github.com/EmonaSantiago/WLW-LetsJam/wiki/%F0%9F%8E%A8Ontwerpen#de-activity-diagram)
 - Wire Flow
 - Flow Chart
 - Mobile  & Desktop Designs
 
-🎨[Figma]()
+🎨[Figma](https://github.com/EmonaSantiago/WLW-LetsJam/wiki/%F0%9F%8E%A8Ontwerpen#figma)
 
-🏃🏻‍♀️💨 [Na het schetsen]()
+🏃🏻‍♀️💨 [Na het schetsen](https://github.com/EmonaSantiago/WLW-LetsJam/wiki/%F0%9F%8E%A8Ontwerpen#planning)
 
 ## ✍️Schetsen papier
 
