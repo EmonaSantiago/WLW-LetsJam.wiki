@@ -12,7 +12,7 @@
 🎨 [Ontwerpen](https://github.com/EmonaSantiago/WLW-LetsJam/wiki/%F0%9F%8E%A8Ontwerpen)
 "ontwerpbeslissingen"
 
-🛠 [Bouwen]()
+🛠 [Bouwen](https://github.com/EmonaSantiago/WLW-LetsJam/wiki/%F0%9F%9B%A0-Bouwen)
 "realiseer beslissingen uit de ontwerpfase"
 
 ⚙️ [Testen]()
