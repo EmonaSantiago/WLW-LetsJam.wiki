@@ -9,6 +9,13 @@ Navigatie Analyseer Process.
 - Issues inschieten
 - Project-board up-to-date houden (Bekijk het [ Project Board > ](https://github.com/users/EmonaSantiago/projects/10))
 
+ProjectBoard method:
+- 🔴 Prismic
+- 🟣 Repo Setup
+- 🔵 Code
++ Using " S , M , L "
+
+
 # De opdracht
 Ontwerp en maak Pub, een website waar de We ❤️ Web sessies op kunnen worden aangekondigd en gedocumenteerd.
 ### Beschrijving
